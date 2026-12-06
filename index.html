@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Hushwood — a quiet wooden-fish tapping toy. One tap. One breath. A moment of your own." />
+    <title>Hushwood — A quiet moment</title>
+    <script type="module" crossorigin src="./assets/index-C6q1XX-v.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-ChPbwVK6.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="rail">
+        <div class="brand">
+          <svg class="mark" viewBox="0 0 32 24" aria-hidden="true">
+            <path d="M3 8 Q10 4 16 8 T29 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M3 16 Q10 12 16 16 T29 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            <circle cx="16" cy="12" r="1.8" fill="currentColor" />
+          </svg>
+          <span class="brand-name" id="brand-name"></span>
+        </div>
+        <div class="status">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="status-text"></span>
+        </div>
+      </header>
+
+      <main class="stage-grid">
+        <section class="caption" aria-label="Invitation">
+          <p class="eyebrow" id="eyebrow"></p>
+          <h1 class="invitation"><span id="invitation-1"></span><br /><span id="invitation-2"></span></h1>
+          <p class="sub" id="invitation-sub"></p>
+          <p class="scene-caption" id="scene-caption"></p>
+        </section>
+
+        <section class="stage" aria-label="Wooden fish">
+          <div id="scene-wrap" class="scene-wrap">
+            <canvas id="scene" role="img"></canvas>
+            <canvas id="scene-2d" class="scene-2d" hidden></canvas>
+            <div id="float-layer" class="float-layer" aria-hidden="true"></div>
+          </div>
+          <p class="hint" id="stage-hint"></p>
+          <button id="strike" class="strike" type="button">
+            <span id="strike-label"></span>
+            <kbd class="keycap" id="keycap"></kbd>
+          </button>
+          <p class="helper" id="strike-helper"></p>
+        </section>
+
+        <aside class="metrics" aria-label="Ritual counters">
+          <div class="metric metric-today">
+            <span class="metric-label" id="today-label"></span>
+            <span id="today-count" class="metric-value">0</span>
+          </div>
+          <div class="metric metric-session">
+            <span class="metric-label" id="session-label"></span>
+            <span id="session-count" class="metric-value metric-value-small">0</span>
+          </div>
+          <div class="metric metric-rhythm">
+            <span class="metric-label" id="rhythm-label"></span>
+            <span id="combo-count" class="metric-value metric-value-small">0</span>
+            <span class="metric-helper" id="rhythm-helper"></span>
+            <span id="rhythm-state" class="rhythm-state"></span>
+          </div>
+        </aside>
+      </main>
+
+      <footer class="dock-wrap">
+        <div class="dock" role="group" aria-label="Sound and rhythm">
+          <button id="sound-toggle" class="dock-btn" type="button" aria-pressed="true">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8v4h3l4 3.5v-11L6 8H3z" fill="currentColor" /><path class="wave" d="M12.5 7.5a3.5 3.5 0 0 1 0 5M14.8 5.2a6.8 6.8 0 0 1 0 9.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+            <span id="sound-label"></span>
+          </button>
+          <span class="divider" aria-hidden="true"></span>
+          <button id="ambience-toggle" class="dock-btn" type="button" aria-pressed="false">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6.5c2.3-1.6 4.6 1.6 7 0s4.6 1.6 7 0M3 10c2.3-1.6 4.6 1.6 7 0s4.6 1.6 7 0M3 13.5c2.3-1.6 4.6 1.6 7 0s4.6 1.6 7 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+            <span id="ambience-label"></span>
+          </button>
+          <span class="divider" aria-hidden="true"></span>
+          <button id="auto-toggle" class="dock-btn" type="button" role="switch" aria-checked="false">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M10 5.8V10l2.8 1.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+            <span id="auto-label"></span>
+          </button>
+        </div>
+        <p id="auto-note" class="auto-note" hidden></p>
+        <p class="footer-line"><span id="footer-text"></span> <a class="credit" id="credit-link" href="https://vibefather.ai/t/3d-wooden-fish-tapping-toy"></a></p>
+      </footer>
+
+      <p id="announcer" class="sr-only" aria-live="polite"></p>
+    </div>
+  </body>
+</html>
